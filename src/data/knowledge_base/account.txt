@@ -1,0 +1,53 @@
+ACCOUNT MANAGEMENT – FAQ
+========================
+
+Q: How do I change my email address?
+A: Go to Account Settings → Profile → Email. Enter your new email and confirm
+   with your current password. A verification link will be sent to the new
+   address. Your old email will remain active until you verify the new one.
+
+Q: How do I delete my account?
+A: Navigate to Account Settings → Privacy → Delete Account. You will be asked
+   to confirm by entering your password. Account deletion is permanent and
+   cannot be reversed. All data will be erased within 30 days per our data
+   retention policy.
+
+Q: I forgot my password.
+A: Click "Forgot Password" on the login page and enter your registered email.
+   A reset link will be sent (valid for 1 hour). If you don't receive it,
+   check spam or contact support at account@support.com.
+
+Q: Can I transfer my subscription to another account?
+A: Subscription transfers are available for Business plans. Contact your
+   account manager or email account@support.com with both account emails
+   and we will arrange the transfer within 2 business days.
+
+Q: How do I update my profile information?
+A: Go to Account Settings → Profile. From there you can update your display
+   name, phone number, timezone, and profile picture.
+
+Q: How do I add team members to my account?
+A: On Professional and Business plans, go to Account Settings → Team →
+   Invite Members. Enter the email addresses of your team. They will
+   receive an invitation link. You can assign roles:
+   - Viewer: read-only access
+   - Editor: can create and edit content
+   - Admin: full access including billing and team management
+
+Q: How do I set up Single Sign-On (SSO)?
+A: SSO is available on Business plans. Go to Account Settings → Security →
+   SSO Configuration. We support SAML 2.0 and OpenID Connect. Upload your
+   Identity Provider metadata XML or enter the configuration manually.
+   Contact enterprise@support.com for setup assistance.
+
+Q: My account has been locked. What do I do?
+A: Accounts are automatically locked after 5 consecutive failed login attempts
+   as a security measure. Wait 30 minutes and try again, or use the "Forgot
+   Password" flow to reset credentials immediately. If you suspect
+   unauthorised access, contact security@support.com right away.
+
+Q: Can I have multiple workspaces under one account?
+A: Yes. Professional plans can create up to 3 workspaces; Business plans
+   allow unlimited workspaces. Each workspace has its own team, files, and
+   settings. Switch between workspaces using the workspace selector in the
+   top-left corner of the dashboard.

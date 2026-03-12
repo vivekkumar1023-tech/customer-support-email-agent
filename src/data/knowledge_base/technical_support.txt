@@ -1,0 +1,64 @@
+TECHNICAL SUPPORT – FAQ
+=======================
+
+Q: I can't log in to my account. What should I do?
+A: First, try resetting your password via the "Forgot Password" link on the
+   login page. If you don't receive the reset email within 5 minutes, check
+   your spam/junk folder. If the issue persists, contact tech@support.com
+   with the email address associated with your account and we will investigate.
+
+Q: The app crashes when I try to open it.
+A: Please try the following steps:
+   1. Force-close the app and reopen it.
+   2. Clear the app cache (Settings → App → Clear Cache).
+   3. Update the app to the latest version from the app store.
+   4. If none of the above works, uninstall and reinstall the app.
+   Report any persistent issues to tech@support.com with your device model
+   and operating system version.
+
+Q: My data is not syncing across devices.
+A: Ensure you are logged into the same account on all devices. Check that
+   background data/sync is enabled in your device settings. If the issue
+   persists, try logging out and back in. Contact support if syncing still
+   fails after 24 hours.
+
+Q: How do I enable two-factor authentication (2FA)?
+A: Go to Account Settings → Security → Two-Factor Authentication. Choose
+   between SMS or an authenticator app (recommended). Follow the on-screen
+   instructions to complete setup. Keep your backup codes in a safe place.
+
+Q: I'm getting a "403 Forbidden" error.
+A: This usually means your account does not have permission to access the
+   requested resource. Verify you are on the correct subscription tier. If
+   you believe this is an error, contact tech@support.com.
+
+Q: The website is loading very slowly.
+A: Try clearing your browser cache and cookies. Disable browser extensions
+   that may interfere. Check https://status.ourapp.com for any ongoing
+   incidents. If you are on a VPN, try disconnecting. Our service performs
+   best on Chrome, Firefox, Safari, and Edge (latest versions).
+
+Q: I received an error "500 Internal Server Error".
+A: This is a server-side issue on our end. Please wait a few minutes and try
+   again. If the error persists for more than 15 minutes, report it to
+   tech@support.com with a screenshot, the URL you were visiting, and the
+   approximate time. Our team monitors for 500 errors and auto-escalates them.
+
+Q: How do I export my data?
+A: Go to Account Settings → Data & Privacy → Export Data. Select the data
+   categories you want (profile, activity, files) and click "Request Export".
+   You will receive a download link via email within 24 hours. The export is
+   provided as a ZIP archive containing JSON and CSV files.
+
+Q: Can I use the API? What are the rate limits?
+A: API access is available on Professional and Business plans. You can generate
+   API keys in Account Settings → Developer → API Keys. Rate limits:
+   - Professional: 1 000 requests/hour
+   - Business: 10 000 requests/hour
+   Full API documentation is at https://docs.ourapp.com/api.
+
+Q: How do I report a security vulnerability?
+A: We take security seriously. Please report vulnerabilities to
+   security@support.com. Do NOT disclose publicly. We operate a responsible
+   disclosure programme and will acknowledge receipt within 24 hours.
+   Critical issues are patched within 72 hours.

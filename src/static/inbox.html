@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inbox – Customer Support Email Agent</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+  <!-- ── Navbar ──────────────────────────────────────────── -->
+  <header class="navbar">
+    <div class="logo">📧 CS Email Agent</div>
+    <nav>
+      <a href="/">Compose</a>
+      <a href="/inbox" class="active">Inbox</a>
+      <a href="/docs" target="_blank">API Docs</a>
+    </nav>
+  </header>
+
+  <!-- ── Main content ────────────────────────────────────── -->
+  <main class="container">
+    <h1 class="page-title">📥 Processed Emails</h1>
+
+    <!-- Stats row -->
+    <div class="stats-row" id="stats-row">
+      <div class="stat-card">
+        <div class="stat-value" id="stat-total">—</div>
+        <div class="stat-label">Total Processed</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="stat-review">—</div>
+        <div class="stat-label">Awaiting Review</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="stat-followups">—</div>
+        <div class="stat-label">Pending Follow-ups</div>
+      </div>
+    </div>
+
+    <!-- Inbox table -->
+    <div class="card" style="padding:0; overflow:hidden;">
+      <table class="inbox-table">
+        <thead>
+          <tr>
+            <th>Sender</th>
+            <th>Subject</th>
+            <th>Category</th>
+            <th>Sentiment</th>
+            <th>Priority</th>
+            <th>Status</th>
+            <th>Time</th>
+          </tr>
+        </thead>
+        <tbody id="inbox-body">
+          <!-- rows injected by JS -->
+        </tbody>
+      </table>
+
+      <!-- Empty state -->
+      <div class="empty-state" id="empty-state">
+        <div class="icon">📭</div>
+        <p>No emails processed yet.<br>Head to <a href="/">Compose</a> to send a mock email.</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- ── Email detail modal ──────────────────────────────── -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal" id="modal">
+      <button class="modal-close" id="modal-close">&times;</button>
+      <h2 id="modal-subject"></h2>
+      <div class="email-from" id="modal-from"></div>
+
+      <div class="result-meta" id="modal-meta"></div>
+
+      <div class="section-label">Customer Email</div>
+      <div class="email-body" id="modal-body"></div>
+
+      <div class="section-label">Agent Reply</div>
+      <div class="agent-reply" id="modal-reply"></div>
+
+      <div id="modal-extras" style="margin-top:1rem;font-size:.85rem;color:var(--text-muted);"></div>
+    </div>
+  </div>
+
+  <script src="/static/js/inbox.js"></script>
+</body>
+</html>

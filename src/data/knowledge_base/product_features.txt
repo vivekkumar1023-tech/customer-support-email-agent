@@ -1,0 +1,51 @@
+PRODUCT FEATURES & GETTING STARTED
+====================================
+
+Overview
+--------
+Our platform is an all-in-one project management and collaboration tool designed
+for teams of all sizes. Key capabilities include task management, file sharing,
+real-time chat, time tracking, and reporting dashboards.
+
+Getting Started
+----------------
+1. Sign up at https://app.ourapp.com/register with your email or Google account.
+2. Create your first workspace and invite team members.
+3. Set up your first project by choosing a template (Kanban, Scrum, or Blank).
+4. Add tasks, assign them to team members, and set due dates.
+5. Use the Dashboard to monitor progress and generate reports.
+
+Core Features
+--------------
+- **Task Management**: Create, assign, and prioritise tasks with labels, due
+  dates, checklists, and attachments. Support for subtasks and dependencies.
+- **Kanban Boards**: Drag-and-drop cards across customisable columns.
+- **Gantt Charts**: Visualise project timelines and dependencies (Professional+).
+- **Time Tracking**: Built-in timer on each task. Weekly timesheets available.
+- **File Sharing**: Upload files up to 250 MB. Preview 50+ file types in-app.
+- **Real-time Chat**: Channel-based messaging with threads, mentions, and emoji.
+- **Reporting**: Burndown charts, velocity reports, and custom dashboards.
+- **Integrations**: Slack, GitHub, Jira, Google Drive, Dropbox, and 100+ via Zapier.
+- **Mobile App**: Full-featured iOS and Android apps with offline mode.
+
+Keyboard Shortcuts
+-------------------
+- Ctrl/Cmd + N : New task
+- Ctrl/Cmd + K : Quick search / command palette
+- Ctrl/Cmd + Shift + M : Toggle sidebar
+- Ctrl/Cmd + Enter : Save and close task
+- Space : Toggle task completion
+
+Notifications
+--------------
+Configure notifications at Account Settings → Notifications. Options include:
+- Email digests: Real-time, hourly, daily, or weekly.
+- Push notifications: Enable/disable per event type.
+- Desktop notifications: Available when using the web app.
+- "Do Not Disturb" mode: Silence all notifications for a set period.
+
+Accessibility
+--------------
+Our platform meets WCAG 2.1 AA standards. Screen reader support, high-contrast
+themes, and full keyboard navigation are available. Report accessibility issues
+to accessibility@support.com.

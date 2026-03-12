@@ -1,0 +1,3 @@
+# Data directory
+# Place knowledge-base documents (txt, pdf, csv …) here.
+# The FAISS index will also be persisted under faiss_index/.

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compose – Customer Support Email Agent</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+  <!-- ── Navbar ──────────────────────────────────────────── -->
+  <header class="navbar">
+    <div class="logo">📧 CS Email Agent</div>
+    <nav>
+      <a href="/" class="active">Compose</a>
+      <a href="/inbox">Inbox</a>
+      <a href="/docs" target="_blank">API Docs</a>
+    </nav>
+  </header>
+
+  <!-- ── Main content ────────────────────────────────────── -->
+  <main class="container">
+    <h1 class="page-title">✉️ Send a Mock Email</h1>
+
+    <div class="compose-grid">
+
+      <!-- LEFT: Compose form -->
+      <div class="card" id="compose-card">
+        <form id="compose-form">
+          <div class="form-group">
+            <label for="sender">From (Customer Email)</label>
+            <input type="email" id="sender" placeholder="customer@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" placeholder="Cannot log in to my account" required>
+          </div>
+          <div class="form-group">
+            <label for="body">Email Body</label>
+            <textarea id="body" rows="8" placeholder="Hi, I've been unable to log in since yesterday. I tried resetting my password but never received the email. Please help!" required></textarea>
+          </div>
+
+          <div style="display:flex; gap:.75rem; align-items:center;">
+            <button type="submit" class="btn btn-primary" id="send-btn">
+              <span id="send-label">🚀 Process Email</span>
+              <span id="send-spinner" class="spinner" style="display:none;"></span>
+            </button>
+            <button type="button" class="btn btn-outline" id="fill-sample-btn">Fill Sample</button>
+            <button type="reset" class="btn btn-outline">Clear</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- RIGHT: Result panel -->
+      <div id="result-panel" class="result-panel">
+        <div class="card">
+          <div class="result-header">
+            <h3>🤖 Agent Response</h3>
+            <span class="badge" id="res-status"></span>
+          </div>
+
+          <div class="result-meta" id="res-meta"></div>
+
+          <div class="section-label" style="font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.4px;color:var(--text-muted);margin-bottom:.4rem;">
+            Generated Reply
+          </div>
+          <div class="result-reply" id="res-reply"></div>
+
+          <div id="res-extras" style="margin-top:1rem;font-size:.85rem;color:var(--text-muted);"></div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

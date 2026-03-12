@@ -1,0 +1,44 @@
+TROUBLESHOOTING GUIDE
+======================
+
+Common Error Codes
+-------------------
+- ERR_AUTH_001: Invalid credentials. Reset your password or check for caps lock.
+- ERR_AUTH_002: Account suspended. Contact support at account@support.com.
+- ERR_AUTH_003: Session expired. Log in again. If this happens frequently, clear
+  cookies and ensure your browser accepts them.
+- ERR_SYNC_001: Sync conflict. Open the conflicting file and choose which version
+  to keep. The other version is saved in Trash for 30 days.
+- ERR_SYNC_002: Sync timeout. Check your internet connection. Files larger than
+  100 MB may take longer on slow connections.
+- ERR_UPLOAD_001: File too large. Maximum upload size is 250 MB per file.
+  Compress the file or split it before uploading.
+- ERR_UPLOAD_002: Unsupported file type. Check the list of supported formats at
+  https://docs.ourapp.com/file-types.
+- ERR_PAY_001: Payment failed. Verify card details and try again, or use a
+  different payment method.
+- ERR_PAY_002: Subscription expired. Renew at Account Settings → Subscription.
+- ERR_PERM_001: Permission denied. Ask your workspace admin to grant access.
+
+Browser Compatibility
+----------------------
+Supported browsers (latest two major versions):
+- Google Chrome
+- Mozilla Firefox
+- Apple Safari
+- Microsoft Edge
+Unsupported: Internet Explorer (all versions).
+
+Network Requirements
+---------------------
+- Minimum bandwidth: 1 Mbps (5 Mbps recommended for video calls).
+- Required ports: 443 (HTTPS), 8443 (WebSocket).
+- If behind a corporate firewall, whitelist *.ourapp.com and *.cdn.ourapp.com.
+
+Mobile Troubleshooting
+-----------------------
+- App not opening: Force-close, clear cache, and ensure OS is updated.
+- Notifications not arriving: Check device notification settings AND in-app
+  notification settings. On Android, disable battery optimisation for our app.
+- Offline mode not working: Ensure you have enabled offline access in app
+  Settings → Offline → Enable. Initial sync may take several minutes.

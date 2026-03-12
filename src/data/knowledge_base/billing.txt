@@ -1,0 +1,54 @@
+BILLING & PAYMENTS – FAQ
+========================
+
+Q: How do I update my payment method?
+A: Go to Account Settings → Billing → Payment Methods. Click "Add new" to enter
+   a new card, or "Edit" next to an existing method. Changes take effect
+   immediately for future invoices. We accept Visa, Mastercard, American Express,
+   and PayPal. Prepaid cards are supported for monthly plans only.
+
+Q: I was charged twice for the same subscription.
+A: Duplicate charges occasionally occur during payment gateway timeouts. Please
+   allow 3–5 business days for the duplicate to be automatically reversed. If it
+   is not reversed after 5 days, contact billing@support.com with your invoice
+   number and we will process a manual refund within 48 hours.
+
+Q: How do I cancel my subscription?
+A: Navigate to Account Settings → Subscription → Cancel Plan. You will retain
+   access until the end of your current billing cycle. No further charges will
+   be applied. Refunds for partial months are not available unless required by
+   local law.
+
+Q: Can I get a refund?
+A: We offer a 14-day money-back guarantee for new subscriptions. After that
+   period, refunds are evaluated on a case-by-case basis. Submit a request at
+   billing@support.com with your account email and reason.
+
+Q: How do I download my invoice?
+A: Go to Account Settings → Billing → Invoice History. Click the PDF icon next
+   to any invoice to download it.
+
+Q: What are the available subscription plans?
+A: We offer three plans:
+   - Starter: $9/month – 1 user, 5 GB storage, email support.
+   - Professional: $29/month – 5 users, 50 GB storage, priority email & chat.
+   - Business: $79/month – unlimited users, 500 GB storage, phone + dedicated
+     account manager, custom integrations, SSO, and SLA guarantees.
+   Annual billing gives a 20% discount on all plans.
+
+Q: Why was my payment declined?
+A: Common reasons: expired card, insufficient funds, bank fraud protection, or
+   incorrect billing address. Verify your card details in Account Settings →
+   Billing → Payment Methods. If the issue persists, contact your bank or try
+   a different payment method.
+
+Q: Can I switch plans mid-cycle?
+A: Yes. Upgrades take effect immediately and you will be charged a pro-rated
+   amount for the remainder of the cycle. Downgrades take effect at the start
+   of the next billing cycle. Navigate to Account Settings → Subscription →
+   Change Plan.
+
+Q: Do you offer discounts for non-profits or education?
+A: Yes! Non-profit organisations and accredited educational institutions receive
+   a 30% discount on Professional and Business plans. Email sales@support.com
+   with proof of status to apply.
